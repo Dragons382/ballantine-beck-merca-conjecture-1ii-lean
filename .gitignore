@@ -1,0 +1,15 @@
+.lake/
+*.olean
+*.ilean
+*.olean.private
+*.olean.server
+*.ir
+*.c
+*.o
+*.trace
+.DS_Store
+*.port.log
+*.ir.sig
+*.private
+*.server
+*.export
