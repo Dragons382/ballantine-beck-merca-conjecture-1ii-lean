@@ -33,7 +33,7 @@ status:
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
   main_results:
-    - declaration: "Arxiv.«2408.13346».oddCount_three_ge_distinctCount_three"
+    - declaration: "BBM2024.oddCount_three_ge_distinctCount_three"
       file: "Solution.lean"
       sorry_count: 0
       axioms: ["propext", "Classical.choice", "Quot.sound"]
@@ -44,7 +44,7 @@ automation:
       framework: "Project Euclid"
       tool_setup: "Human-directed, AI-assisted proof development, exact integer experiments, and local Lean 4.36.0 verification."
 fidelity:
-  divergences: "None in the mathematical statement. The challenge copies the upstream definitions and theorem verbatim."
+  divergences: "None in the mathematical statement. The challenge copies the upstream definitions and proposition; the comparator theorem has an ordinary Lean namespace for registry compatibility. The solution preserves the original theorem and proves the alias directly."
 review:
   status: "self-assessed"
   notes: "Independent novelty, peer review and registration are pending. Two separately certified lower-bound calculations close the same exact target."

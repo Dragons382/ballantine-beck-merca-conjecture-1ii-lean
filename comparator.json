@@ -2,7 +2,7 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
-    "Arxiv.«2408.13346».oddCount_three_ge_distinctCount_three"
+    "BBM2024.oddCount_three_ge_distinctCount_three"
   ],
   "permitted_axioms": [
     "propext",

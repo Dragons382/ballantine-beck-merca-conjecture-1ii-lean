@@ -19,3 +19,11 @@ theorem oddCount_three_ge_distinctCount_three (n : ℕ) (hn : 21 ≤ n) :
     PrefixExplicit.finalLower80 PrefixExplicit.finalLower110
 end Arxiv.«2408.13346»
 #print axioms Arxiv.«2408.13346».oddCount_three_ge_distinctCount_three
+
+namespace BBM2024
+open Arxiv.«2408.13346»
+theorem oddCount_three_ge_distinctCount_three (n : ℕ) (hn : 21 ≤ n) :
+    distinctCount 3 n ≤ oddCount 3 n :=
+  Arxiv.«2408.13346».oddCount_three_ge_distinctCount_three n hn
+end BBM2024
+#print axioms BBM2024.oddCount_three_ge_distinctCount_three
